@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Esa Mohammed — Public Service · Policy · International Affairs</title>
+  <meta name="description" content="The official website of Esa Mohammed — Youth Commissioner for Solihull, founder, speaker and youth-policy advocate.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #0a0a0a;
+      color: #f4f4f0;
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1180px, 90%);
+      margin: auto;
+    }
+
+    /* NAVIGATION */
+
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+      padding: 22px 0;
+      background: rgba(10,10,10,.75);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: 700;
+      letter-spacing: -.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-size: 14px;
+      color: #bdbdbd;
+    }
+
+    .nav-links a:hover {
+      color: white;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 100px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      color: #aaa;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: clamp(64px, 10vw, 128px);
+      line-height: .88;
+      letter-spacing: -6px;
+      margin-bottom: 30px;
+    }
+
+    .hero h1 span {
+      font-family: "Playfair Display", serif;
+      font-style: italic;
+      font-weight: 500;
+    }
+
+    .hero-description {
+      max-width: 620px;
+      font-size: 19px;
+      color: #bdbdbd;
+      margin-bottom: 38px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .button {
+      padding: 14px 21px;
+      border: 1px solid #444;
+      border-radius: 999px;
+      font-size: 14px;
+      transition: .25s;
+    }
+
+    .button.primary {
+      background: #f4f4f0;
+      color: #0a0a0a;
+      border-color: #f4f4f0;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+    }
+
+    .portrait {
+      height: 620px;
+      background:
+        linear-gradient(180deg, transparent 50%, rgba(0,0,0,.75)),
+        url("PHOTO-URL-HERE") center/cover;
+      border-radius: 4px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .portrait-note {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      font-size: 12px;
+      color: #ddd;
+    }
+
+    /* STATS */
+
+    .stats {
+      border-top: 1px solid #262626;
+      border-bottom: 1px solid #262626;
+      padding: 45px 0;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+    }
+
+    .stat-number {
+      font-size: 42px;
+      font-weight: 600;
+      letter-spacing: -2px;
+    }
+
+    .stat-label {
+      color: #999;
+      font-size: 13px;
+      margin-top: 4px;
+    }
+
+    /* SECTIONS */
+
+    section {
+      padding: 130px 0;
+    }
+
+    .section-label {
+      color: #777;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 11px;
+      margin-bottom: 25px;
+    }
+
+    .section-title {
+      font-size: clamp(40px, 6vw, 75px);
+      letter-spacing: -3px;
+      line-height: .95;
+      margin-bottom: 30px;
+    }
+
+    .section-text {
+      color: #aaa;
+      max-width: 720px;
+      font-size: 18px;
+    }
+
+    /* FEATURE GRID */
+
+    .feature-grid {
+      margin-top: 60px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      border: 1px solid #292929;
+      padding: 38px;
+      min-height: 270px;
+      transition: .3s;
+      background: #0d0d0d;
+    }
+
+    .card:hover {
+      border-color: #666;
+      transform: translateY(-5px);
+    }
+
+    .card-number {
+      color: #666;
+      font-size: 12px;
+      margin-bottom: 70px;
+    }
+
+    .card h3 {
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #999;
+      font-size: 15px;
+    }
+
+    /* TIMELINE */
+
+    .timeline {
+      margin-top: 60px;
+      border-top: 1px solid #292929;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      padding: 35px 0;
+      border-bottom: 1px solid #292929;
+    }
+
+    .timeline-year {
+      color: #777;
+      font-size: 14px;
+    }
+
+    .timeline-item h3 {
+      font-size: 25px;
+      margin-bottom: 8px;
+    }
+
+    .timeline-item p {
+      color: #999;
+      max-width: 650px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      border-top: 1px solid #292929;
+      padding: 50px 0;
+      color: #777;
+      font-size: 13px;
+    }
+
+    .footer-flex {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    /* MOBILE */
+
+    @media(max-width: 800px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .portrait {
+        height: 500px;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      h1 {
+        letter-spacing: -4px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <div class="container nav-inner">
+    <a href="#" class="logo">ESA MOHAMMED</a>
+
+    <div class="nav-links">
+      <a href="#public-service">Public Service</a>
+      <a href="#founder">Founder</a>
+      <a href="#international">International</a>
+      <a href="#speaking">Speaking</a>
+      <a href="#timeline">Timeline</a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- HERO -->
+
+<header class="hero">
+  <div class="container hero-grid">
+
+    <div>
+      <div class="eyebrow">Public Service · Policy · International Affairs</div>
+
+      <h1>
+        Esa<br>
+        <span>Mohammed</span>
+      </h1>
+
+      <p class="hero-description">
+        Youth public servant, policy advocate, international speaker and founder
+        working across youth representation, public policy, international affairs,
+        equal opportunity, entrepreneurship and technology.
+      </p>
+
+      <div class="buttons">
+        <a class="button primary" href="#public-service">Explore my work</a>
+        <a class="button" href="#timeline">My journey →</a>
+      </div>
+    </div>
+
+    <div class="portrait">
+      <div class="portrait-note">
+        Esa Mohammed · Youth Commissioner for Solihull
+      </div>
+    </div>
+
+  </div>
+</header>
+
+
+<!-- STATS -->
+
+<div class="stats">
+  <div class="container stats-grid">
+
+    <div>
+      <div class="stat-number">Youth</div>
+      <div class="stat-label">Commissioner for Solihull</div>
+    </div>
+
+    <div>
+      <div class="stat-number">75+</div>
+      <div class="stat-label">Equal Futures Hub members</div>
+    </div>
+
+    <div>
+      <div class="stat-number">TEDx</div>
+      <div class="stat-label">Youth speaker — 2026</div>
+    </div>
+
+    <div>
+      <div class="stat-number">Global</div>
+      <div class="stat-label">International network</div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- INTRO -->
+
+<section>
+  <div class="container">
+
+    <div class="section-label">01 / Profile</div>
+
+    <h2 class="section-title">
+      Building things.<br>
+      Representing people.
+    </h2>
+
+    <p class="section-text">
+      My work sits at the intersection of public service, youth policy,
+      international affairs, entrepreneurship and technology. From elected
+      youth representation to building an international organisation, I have
+      focused on turning ideas into things that actually exist.
+    </p>
+
+  </div>
+</section>
+
+
+<!-- PUBLIC SERVICE -->
+
+<section id="public-service">
+  <div class="container">
+
+    <div class="section-label">02 / Public Service</div>
+
+    <h2 class="section-title">Youth Commissioner<br>for Solihull.</h2>
+
+    <p class="section-text">
+      Elected as Youth Commissioner for Solihull, working to represent young
+      people's views and contribute to conversations around policing, community
+      safety and public policy.
+    </p>
+
+    <div class="feature-grid">
+
+      <div class="card">
+        <div class="card-number">01</div>
+        <h3>Youth Voice</h3>
+        <p>
+          Representing young people and bringing their perspectives into
+          conversations with decision-makers.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-number">02</div>
+        <h3>Policing</h3>
+        <p>
+          Worked with West Midlands Police and engaged with policing and
+          community-safety issues affecting young people.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FOUNDER -->
+
+<section id="founder">
+  <div class="container">
+
+    <div class="section-label">03 / Founder</div>
+
+    <h2 class="section-title">Equal Futures<br>Hub.</h2>
+
+    <p class="section-text">
+      Founded Equal Futures Hub, a youth-led international movement focused
+      on inequality of opportunity and creating greater access to opportunity.
+    </p>
+
+    <div class="feature-grid">
+
+      <div class="card">
+        <div class="card-number">01</div>
+        <h3>75+ members</h3>
+        <p>
+          Built an international community of young people across multiple
+          countries.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-number">02</div>
+        <h3>Leadership</h3>
+        <p>
+          Created an international board and leadership structure spanning
+          research, outreach, international relations and communications.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-number">03</div>
+        <h3>Research</h3>
+        <p>
+          Developed youth-policy research, reports and campaigns focused on
+          inequality and opportunity.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-number">04</div>
+        <h3>Partnerships</h3>
+        <p>
+          Developed relationships and formal partnership opportunities with
+          external organisations.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- INTERNATIONAL -->
+
+<section id="international">
+  <div class="container">
+
+    <div class="section-label">04 / International Affairs</div>
+
+    <h2 class="section-title">Diplomacy<br>without borders.</h2>
+
+    <p class="section-text">
+      Developed substantial Model United Nations and international diplomacy
+      experience, including representing Pakistan and participating in
+      international conferences.
+    </p>
+
+    <div class="feature-grid">
+
+      <div class="card">
+        <div class="card-number">MUN</div>
+        <h3>Pakistan</h3>
+        <p>Represented Pakistan in Model United Nations.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-number">TIRANA</div>
+        <h3>SFMUN</h3>
+        <p>Participated in international MUN in Tirana.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SPEAKING -->
+
+<section id="speaking">
+  <div class="container">
+
+    <div class="section-label">05 / Speaking</div>
+
+    <h2 class="section-title">A voice worth<br>hearing.</h2>
+
+    <div class="feature-grid">
+
+      <div class="card">
+        <div class="card-number">2026</div>
+        <h3>TEDxYouth</h3>
+        <p>
+          Selected as a TEDxYouth Doncaster 2026 speaker.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-number">OXFORD</div>
+        <h3>Oxford</h3>
+        <p>
+          Invited to speak at Oxford University.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-number">PARIS</div>
+        <h3>UNESCO</h3>
+        <p>
+          Invited to speak at UNESCO Headquarters in Paris.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-number">POLICY</div>
+        <h3>House of Commons</h3>
+        <p>
+          Youth work and reporting connected with the House of Commons.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- BUILDING -->
+
+<section>
+  <div class="container">
+
+    <div class="section-label">06 / Building</div>
+
+    <h2 class="section-title">More than<br>public service.</h2>
+
+    <p class="section-text">
+      Alongside public and youth-policy work, I have experimented with
+      entrepreneurship, technology and automation.
+    </p>
+
+    <div class="feature-grid">
+
+      <div class="card">
+        <div class="card-number">01</div>
+        <h3>E-commerce</h3>
+        <p>
+          Built an e-commerce business generating thousands of pounds in sales.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-number">02</div>
+        <h3>Technology</h3>
+        <p>
+          Built a Bitcoin trading bot as a technical automation project.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- TIMELINE -->
+
+<section id="timeline">
+  <div class="container">
+
+    <div class="section-label">07 / Timeline</div>
+
+    <h2 class="section-title">The journey<br>so far.</h2>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-year">PUBLIC SERVICE</div>
+        <div>
+          <h3>Youth Commissioner for Solihull</h3>
+          <p>
+            Elected to represent young people and contribute to youth-policy
+            and policing conversations.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">FOUNDING</div>
+        <div>
+          <h3>Equal Futures Hub</h3>
+          <p>
+            Founded and developed an international youth-led movement focused
+            on inequality of opportunity.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">INTERNATIONAL</div>
+        <div>
+          <h3>Diplomacy & MUN</h3>
+          <p>
+            Built international diplomacy experience through Model United
+            Nations and representing Pakistan.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">SPEAKING</div>
+        <div>
+          <h3>TEDxYouth</h3>
+          <p>
+            Selected to speak at TEDxYouth Doncaster 2026.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container footer-flex">
+    <div>© Esa Mohammed</div>
+    <div>Youth Public Service · Policy · International Affairs</div>
+  </div>
+</footer>
+
+</body>
+</html>
