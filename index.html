@@ -1,550 +1,945 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Esa Mohammed — Youth Voice · Public Service · Global Perspective</title>
+<title>Esa Mohammed | Public Service, Youth Voice & Global Affairs</title>
+
+<meta name="description" content="The official website of Esa Mohammed — Youth Commissioner for Solihull, founder of Equal Futures Hub and TEDxYouth speaker.">
+<meta name="theme-color" content="#f5f3ee">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-:root{
-    --bg:#f7f6f2;
-    --text:#111;
-    --muted:#666;
-    --line:#d8d6d0;
-    --dark:#111;
-    --white:#fff;
+:root {
+    --bg: #f5f3ee;
+    --paper: #fbfaf7;
+    --text: #191919;
+    --muted: #77746e;
+    --line: #dedbd3;
+    --dark: #191919;
+    --gold: #a58b62;
+    --gold-light: #c6b18e;
+    --white: #ffffff;
+    --serif: "Playfair Display", Georgia, serif;
+    --sans: "DM Sans", Arial, sans-serif;
+    --container: 1240px;
 }
 
-*{
-    box-sizing:border-box;
-    margin:0;
-    padding:0;
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
-html{
-    scroll-behavior:smooth;
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
 }
 
-body{
-    background:var(--bg);
-    color:var(--text);
-    font-family:"DM Sans",sans-serif;
-    line-height:1.6;
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
 }
 
-img{
-    display:block;
-    max-width:100%;
+img {
+    display: block;
+    max-width: 100%;
 }
 
-a{
-    color:inherit;
-    text-decoration:none;
+a {
+    color: inherit;
+    text-decoration: none;
 }
 
-.container{
-    width:min(1180px,90%);
-    margin:auto;
+button {
+    font: inherit;
 }
 
-/* NAV */
-
-nav{
-    position:sticky;
-    top:0;
-    z-index:100;
-    background:rgba(247,246,242,.94);
-    backdrop-filter:blur(12px);
-    border-bottom:1px solid var(--line);
+::selection {
+    background: var(--gold);
+    color: white;
 }
 
-.nav-inner{
-    min-height:72px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
+.container {
+    width: min(var(--container), 88%);
+    margin: 0 auto;
 }
 
-.logo{
-    font-size:14px;
-    font-weight:700;
-    letter-spacing:1.5px;
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 20px;
+    z-index: 999;
+    background: var(--dark);
+    color: white;
+    padding: 12px 18px;
 }
 
-.nav-links{
-    display:flex;
-    gap:27px;
-    font-size:13px;
-    font-weight:500;
+.skip-link:focus {
+    top: 20px;
 }
 
-.nav-links a:hover{
-    opacity:.55;
+/* NAVIGATION */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(245,243,238,.94);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--line);
+}
+
+.nav-inner {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.logo {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 12px;
+    font-weight: 500;
+    color: #55524c;
+    transition: color .25s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-contact {
+    border: 1px solid var(--text);
+    padding: 10px 17px;
+    transition: .25s;
+}
+
+.nav-contact:hover {
+    background: var(--dark);
+    color: white !important;
 }
 
 /* HERO */
 
-.hero{
-    min-height:calc(100vh - 72px);
-    display:grid;
-    grid-template-columns:1.05fr .95fr;
-    align-items:center;
-    gap:70px;
-    padding:85px 0;
+.hero {
+    min-height: 750px;
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 65px;
+    padding: 100px 0 110px;
 }
 
-.eyebrow{
-    font-size:11px;
-    font-weight:700;
-    text-transform:uppercase;
-    letter-spacing:2.5px;
-    margin-bottom:22px;
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--gold);
+    margin-bottom: 30px;
 }
 
-h1{
-    font-family:"Playfair Display",serif;
-    font-size:clamp(68px,9vw,125px);
-    line-height:.84;
-    letter-spacing:-6px;
-    margin-bottom:32px;
+.eyebrow::before {
+    content: "";
+    width: 30px;
+    height: 1px;
+    background: var(--gold);
 }
 
-.hero-description{
-    max-width:650px;
-    color:#4f4f4f;
-    font-size:20px;
-    line-height:1.55;
+h1 {
+    font-family: var(--serif);
+    font-size: clamp(65px, 8.5vw, 116px);
+    font-weight: 500;
+    line-height: .94;
+    letter-spacing: -5px;
+    margin-bottom: 35px;
 }
 
-.hero-meta{
-    margin-top:25px;
-    font-size:13px;
-    color:#555;
+h1 span {
+    color: var(--gold);
+    font-style: italic;
 }
 
-.buttons{
-    display:flex;
-    gap:12px;
-    margin-top:32px;
-    flex-wrap:wrap;
+.hero-description {
+    max-width: 560px;
+    color: #5d5a54;
+    font-size: 18px;
+    line-height: 1.8;
 }
 
-.btn{
-    display:inline-block;
-    padding:13px 20px;
-    border:1px solid #111;
-    font-size:13px;
-    font-weight:600;
-    transition:.2s;
+.hero-meta {
+    margin-top: 25px;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .5px;
 }
 
-.btn-dark{
-    background:#111;
-    color:white;
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 35px;
 }
 
-.btn:hover{
-    transform:translateY(-2px);
-    opacity:.78;
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 49px;
+    padding: 13px 23px;
+    border: 1px solid var(--text);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    transition: background .25s, color .25s, transform .25s;
 }
 
-/* HERO PHOTO */
+.btn:hover {
+    transform: translateY(-3px);
+}
 
-.hero-photo{
-    width:100%;
-    height:auto;
-    max-height:720px;
-    object-fit:contain;
-    object-position:center;
+.btn-dark {
+    background: var(--dark);
+    color: white;
+}
+
+.btn-dark:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+}
+
+.btn-outline:hover {
+    background: var(--dark);
+    color: white;
+}
+
+.hero-visual {
+    position: relative;
+    min-height: 540px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-frame {
+    width: 86%;
+    height: 540px;
+    overflow: hidden;
+    background: #e7e3da;
+    position: relative;
+}
+
+.hero-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-frame::after {
+    content: "";
+    position: absolute;
+    inset: 15px;
+    border: 1px solid rgba(255,255,255,.55);
+    pointer-events: none;
+}
+
+.hero-caption {
+    position: absolute;
+    bottom: 22px;
+    left: 0;
+    background: var(--paper);
+    padding: 17px 24px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    z-index: 2;
 }
 
 /* STATS */
 
-.stats{
-    border-top:1px solid var(--line);
-    border-bottom:1px solid var(--line);
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
+.stats-wrap {
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
 }
 
-.stat{
-    padding:32px 22px;
-    border-right:1px solid var(--line);
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
 }
 
-.stat:last-child{
-    border-right:0;
+.stat {
+    padding: 36px 28px;
+    border-right: 1px solid var(--line);
 }
 
-.stat-number{
-    display:block;
-    font-family:"Playfair Display",serif;
-    font-size:42px;
-    line-height:1;
-    margin-bottom:8px;
+.stat:first-child {
+    padding-left: 0;
 }
 
-.stat-label{
-    color:#666;
-    font-size:12px;
+.stat:last-child {
+    border-right: 0;
+}
+
+.stat-number {
+    display: block;
+    font-family: var(--serif);
+    font-size: 45px;
+    line-height: 1.1;
+    margin-bottom: 9px;
+}
+
+.stat-label {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.6;
 }
 
 /* GENERAL SECTIONS */
 
-section{
-    padding:120px 0;
+section.content-section {
+    padding: 115px 0;
 }
 
-.section-kicker{
-    font-size:11px;
-    font-weight:700;
-    text-transform:uppercase;
-    letter-spacing:2.5px;
-    margin-bottom:18px;
+.section-kicker {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--gold);
+    margin-bottom: 22px;
 }
 
-.section-title{
-    font-family:"Playfair Display",serif;
-    font-size:clamp(45px,6vw,75px);
-    line-height:.98;
-    letter-spacing:-2px;
-    margin-bottom:45px;
+.section-title {
+    font-family: var(--serif);
+    font-size: clamp(43px, 5.5vw, 72px);
+    line-height: 1.06;
+    font-weight: 500;
+    letter-spacing: -2px;
+    margin-bottom: 35px;
 }
 
-.section-intro{
-    max-width:700px;
-    font-size:20px;
-    color:#555;
+.section-intro {
+    max-width: 720px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #68645d;
 }
 
 /* ABOUT */
 
-.about{
-    display:grid;
-    grid-template-columns:.85fr 1.15fr;
-    gap:80px;
-    align-items:center;
+.about-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 100px;
+    align-items: center;
 }
 
-.about img{
-    width:100%;
-    max-height:620px;
-    object-fit:contain;
+.about-image-wrap {
+    background: #e7e3da;
+    padding: 12px;
 }
 
-.about-text p{
-    color:#555;
-    font-size:18px;
-    margin-bottom:20px;
+.about-image {
+    width: 100%;
+    max-height: 650px;
+    object-fit: cover;
+}
+
+.about-copy p {
+    font-size: 16px;
+    color: #68645d;
+    margin-bottom: 22px;
+}
+
+.about-note {
+    border-left: 2px solid var(--gold);
+    padding: 5px 0 5px 22px;
+    margin-top: 32px;
+    font-family: var(--serif);
+    font-size: 23px;
+    line-height: 1.5;
+}
+
+/* DARK SECTIONS */
+
+.dark-section {
+    background: var(--dark);
+    color: white;
+}
+
+.dark-section .section-intro {
+    color: #aaa69e;
+}
+
+.dark-section .section-kicker {
+    color: var(--gold-light);
 }
 
 /* PUBLIC SERVICE */
 
-.dark-section{
-    background:#111;
-    color:white;
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1px;
+    margin-top: 65px;
+    background: #383838;
+    border: 1px solid #383838;
 }
 
-.dark-section .section-kicker{
-    color:#aaa;
+.service-card {
+    background: var(--dark);
+    padding: 43px;
+    min-height: 270px;
+    transition: background .3s;
 }
 
-.dark-section .section-intro{
-    color:#bbb;
+.service-card:hover {
+    background: #242424;
 }
 
-.service-grid{
-    margin-top:60px;
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:1px;
-    background:#333;
+.service-card-number {
+    color: var(--gold-light);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 38px;
 }
 
-.service-card{
-    background:#111;
-    padding:42px;
-    min-height:250px;
+.service-card h3 {
+    font-family: var(--serif);
+    font-size: 31px;
+    font-weight: 500;
+    margin-bottom: 15px;
 }
 
-.service-card-number{
-    color:#888;
-    font-size:12px;
-    margin-bottom:35px;
+.service-card p {
+    color: #aaa69e;
+    font-size: 14px;
+    max-width: 430px;
 }
 
-.service-card h3{
-    font-family:"Playfair Display",serif;
-    font-size:34px;
-    margin-bottom:15px;
-}
-
-.service-card p{
-    color:#aaa;
+.service-link {
+    margin-top: 35px;
 }
 
 /* FOUNDER */
 
-.founder-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:60px;
-    align-items:center;
+.founder-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+    align-items: center;
 }
 
-.founder-image{
-    width:100%;
-    max-height:600px;
-    object-fit:contain;
+.founder-image-wrap {
+    background: #e7e3da;
+    padding: 12px;
 }
 
-.founder-copy p{
-    color:#555;
-    font-size:18px;
-    margin-bottom:22px;
+.founder-image {
+    width: 100%;
+    max-height: 620px;
+    object-fit: cover;
 }
 
-.big-number{
-    font-family:"Playfair Display",serif;
-    font-size:80px;
-    line-height:1;
+.big-number {
+    font-family: var(--serif);
+    font-size: 92px;
+    line-height: 1;
+    color: var(--gold);
 }
 
-.small-label{
-    color:#666;
-    font-size:13px;
+.small-label {
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 8px;
+    letter-spacing: .5px;
+}
+
+.founder-copy p {
+    color: #68645d;
+    font-size: 16px;
+    margin-top: 25px;
 }
 
 /* INTERNATIONAL */
 
-.international-grid{
-    display:grid;
-    grid-template-columns:1.1fr .9fr;
-    gap:70px;
-    align-items:center;
+.international-grid {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 80px;
+    align-items: center;
 }
 
-.international-image{
-    width:100%;
-    max-height:650px;
-    object-fit:contain;
+.international-image-wrap {
+    background: #e7e3da;
+    padding: 12px;
 }
 
-.list{
-    border-top:1px solid var(--line);
+.international-image {
+    width: 100%;
+    max-height: 650px;
+    object-fit: cover;
 }
 
-.list-item{
-    padding:22px 0;
-    border-bottom:1px solid var(--line);
-    display:flex;
-    justify-content:space-between;
-    gap:20px;
+.list {
+    margin-top: 40px;
+    border-top: 1px solid var(--line);
 }
 
-.list-item span{
-    color:#777;
+.list-item {
+    padding: 21px 0;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.list-item strong {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.list-item span {
+    color: var(--gold);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
 }
 
 /* SPEAKING */
 
-.speaking-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:20px;
+.speaking-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 60px;
 }
 
-.speaking-card{
-    border-top:1px solid #111;
-    padding-top:25px;
+.speaking-card {
+    border-top: 1px solid #555;
+    padding-top: 27px;
+    transition: border-color .3s;
 }
 
-.speaking-card h3{
-    font-family:"Playfair Display",serif;
-    font-size:28px;
-    margin-bottom:12px;
+.speaking-card:hover {
+    border-color: var(--gold);
 }
 
-.speaking-card p{
-    color:#666;
+.speaking-number {
+    color: var(--gold-light);
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+}
+
+.speaking-card h3 {
+    font-family: var(--serif);
+    font-size: 29px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.speaking-card p {
+    color: #aaa69e;
+    font-size: 13px;
+    line-height: 1.8;
 }
 
 /* QUOTE */
 
-.quote{
-    background:#e7e5df;
-    padding:85px 9%;
+.quote-section {
+    padding: 100px 0 !important;
 }
 
-.quote-text{
-    font-family:"Playfair Display",serif;
-    font-size:clamp(32px,4.5vw,58px);
-    line-height:1.08;
+.quote {
+    position: relative;
+    background: #eae7df;
+    padding: 85px 9%;
+    overflow: hidden;
 }
 
-.quote-credit{
-    margin-top:25px;
-    color:#666;
-    font-size:13px;
+.quote::before {
+    content: "“";
+    position: absolute;
+    top: -65px;
+    left: 25px;
+    font-family: var(--serif);
+    font-size: 220px;
+    color: rgba(165,139,98,.13);
+    line-height: 1;
+}
+
+.quote-text {
+    position: relative;
+    font-family: var(--serif);
+    font-size: clamp(30px, 4.2vw, 55px);
+    line-height: 1.2;
+    z-index: 1;
+}
+
+.quote-credit {
+    margin-top: 30px;
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 2px;
 }
 
 /* TIMELINE */
 
-.timeline{
-    border-left:1px solid #aaa;
-    margin-left:8px;
+.timeline {
+    border-left: 1px solid #c7c2b8;
+    margin-left: 8px;
+    margin-top: 55px;
 }
 
-.timeline-item{
-    position:relative;
-    padding:0 0 55px 40px;
+.timeline-item {
+    position: relative;
+    padding: 0 0 55px 42px;
 }
 
-.timeline-item:last-child{
-    padding-bottom:0;
+.timeline-item:last-child {
+    padding-bottom: 0;
 }
 
-.timeline-item::before{
-    content:"";
-    position:absolute;
-    left:-5px;
-    top:5px;
-    width:9px;
-    height:9px;
-    border-radius:50%;
-    background:#111;
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -5px;
+    top: 5px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--gold);
+    box-shadow: 0 0 0 5px var(--bg);
 }
 
-.timeline-year{
-    font-size:11px;
-    font-weight:700;
-    letter-spacing:2px;
-    text-transform:uppercase;
+.timeline-year {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
 }
 
-.timeline-item h3{
-    font-family:"Playfair Display",serif;
-    font-size:31px;
-    margin:5px 0 7px;
+.timeline-item h3 {
+    font-family: var(--serif);
+    font-size: 30px;
+    font-weight: 500;
+    margin: 8px 0;
 }
 
-.timeline-item p{
-    color:#666;
-    max-width:650px;
+.timeline-item p {
+    color: var(--muted);
+    max-width: 680px;
+    font-size: 14px;
 }
 
 /* MEDIA */
 
-.media-list{
-    border-top:1px solid #111;
+.media-list {
+    border-top: 1px solid var(--line);
+    margin-top: 50px;
 }
 
-.media-item{
-    padding:25px 0;
-    border-bottom:1px solid var(--line);
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:20px;
+.media-item {
+    padding: 25px 5px;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    transition: padding .25s;
 }
 
-.media-item:hover{
-    padding-left:8px;
+.media-item:hover {
+    padding-left: 15px;
 }
 
-.media-item strong{
-    font-size:15px;
+.media-item strong {
+    font-size: 13px;
+    font-weight: 600;
 }
 
-.media-item span{
-    color:#777;
+.media-item span {
+    color: var(--gold);
+    font-size: 18px;
+}
+
+/* CONTACT */
+
+.contact-section {
+    background: #eae7df;
+    padding: 90px 0 !important;
+}
+
+.contact-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.contact-inner .section-title {
+    margin-bottom: 15px;
+}
+
+.contact-inner p {
+    color: #68645d;
+    font-size: 14px;
 }
 
 /* FOOTER */
 
-footer{
-    border-top:1px solid var(--line);
-    padding:45px 0;
+footer {
+    background: var(--dark);
+    color: white;
+    padding: 42px 0;
 }
 
-.footer-inner{
-    display:flex;
-    justify-content:space-between;
-    gap:20px;
-    color:#666;
-    font-size:13px;
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
 }
 
-/* MOBILE */
+.footer-brand {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
 
-@media(max-width:850px){
+.footer-note {
+    color: #aaa69e;
+    font-size: 11px;
+}
 
-    .nav-links{
-        display:none;
+.back-top {
+    color: var(--gold-light);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-copy {
+    animation: fadeUp .8s ease both;
+}
+
+.hero-visual {
+    animation: fadeUp 1s ease .15s both;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+    .nav-links {
+        gap: 13px;
     }
 
-    .hero{
-        grid-template-columns:1fr;
-        gap:45px;
-        padding:65px 0;
+    .nav-links a {
+        font-size: 10px;
     }
 
-    h1{
-        font-size:68px;
-        letter-spacing:-4px;
+    .hero {
+        gap: 35px;
     }
 
-    .hero-photo{
-        max-height:650px;
-    }
-
-    .stats{
-        grid-template-columns:1fr 1fr;
-    }
-
-    .stat:nth-child(2){
-        border-right:0;
-    }
-
-    .stat:nth-child(3){
-        border-top:1px solid var(--line);
-    }
-
-    .stat:nth-child(4){
-        border-top:1px solid var(--line);
-        border-right:0;
-    }
-
-    .about,
+    .about-grid,
     .founder-grid,
-    .international-grid{
-        grid-template-columns:1fr;
-        gap:45px;
+    .international-grid {
+        gap: 50px;
+    }
+}
+
+@media (max-width: 760px) {
+    .container {
+        width: 88%;
     }
 
-    .service-grid{
-        grid-template-columns:1fr;
+    .nav-inner {
+        min-height: 68px;
+        flex-wrap: wrap;
+        padding: 16px 0;
+        gap: 14px;
     }
 
-    .speaking-grid{
-        grid-template-columns:1fr;
+    .nav-links {
+        display: flex;
+        width: 100%;
+        overflow-x: auto;
+        padding-bottom: 5px;
+        gap: 22px;
+        scrollbar-width: none;
     }
 
-    section{
-        padding:80px 0;
+    .nav-links::-webkit-scrollbar {
+        display: none;
     }
 
-    .section-title{
-        margin-bottom:32px;
+    .nav-links a {
+        white-space: nowrap;
+        font-size: 11px;
     }
 
-    .footer-inner{
-        flex-direction:column;
+    .nav-contact {
+        display: none;
+    }
+
+    .hero {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 75px 0 80px;
+    }
+
+    h1 {
+        font-size: clamp(65px, 15vw, 95px);
+        letter-spacing: -4px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-visual {
+        min-height: 420px;
+    }
+
+    .hero-frame {
+        height: 420px;
+        width: 90%;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .stat {
+        padding: 27px 18px;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .stat:first-child {
+        padding-left: 18px;
+    }
+
+    .stat:nth-child(2) {
+        border-right: 0;
+    }
+
+    .stat:nth-child(3) {
+        border-bottom: 0;
+    }
+
+    .stat:nth-child(4) {
+        border-right: 0;
+        border-bottom: 0;
+    }
+
+    .stat-number {
+        font-size: 37px;
+    }
+
+    section.content-section {
+        padding: 80px 0;
+    }
+
+    .about-grid,
+    .founder-grid,
+    .international-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 32px;
+        min-height: auto;
+    }
+
+    .speaking-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .speaking-number {
+        margin-bottom: 20px;
+    }
+
+    .quote {
+        padding: 60px 8%;
+    }
+
+    .contact-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
     }
 }
 </style>
@@ -552,9 +947,12 @@ footer{
 
 <body>
 
-<nav>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav aria-label="Main navigation">
     <div class="container nav-inner">
-        <div class="logo">ESA MOHAMMED</div>
+
+        <a href="#top" class="logo">ESA <span>MOHAMMED</span></a>
 
         <div class="nav-links">
             <a href="#about">About</a>
@@ -562,108 +960,126 @@ footer{
             <a href="#founder">Founder</a>
             <a href="#international">International</a>
             <a href="#speaking">Speaking</a>
+            <a href="#timeline">Journey</a>
             <a href="#media">Media</a>
         </div>
+
+        <a class="nav-contact" href="mailto:contact@esamohammed.com">Contact ↗</a>
+
     </div>
 </nav>
 
-<main>
+<main id="main">
 
 <!-- HERO -->
 
-<section class="hero">
-    <div>
+<section class="container hero" id="top">
+
+    <div class="hero-copy">
+
         <div class="eyebrow">
             Youth Voice · Public Service · Global Perspective
         </div>
 
         <h1>
-            Esa<br>Mohammed
+            Esa<br>
+            <span>Mohammed.</span>
         </h1>
 
         <p class="hero-description">
-            Youth public servant, founder and international speaker working
-            across youth voice, public policy and global affairs.
+            Youth public servant, founder and international speaker
+            working across youth voice, public policy and global affairs.
         </p>
 
         <div class="hero-meta">
-            Youth Commissioner for Solihull · Founder · TEDxYouth Speaker
+            YOUTH COMMISSIONER FOR SOLIHULL · FOUNDER · TEDxYOUTH SPEAKER
         </div>
 
         <div class="buttons">
-            <a class="btn btn-dark" href="#service">
-                Explore my work
-            </a>
+            <a class="btn btn-dark" href="#service">Explore my work ↗</a>
 
-            <a class="btn" href="https://uk.linkedin.com/in/esa-mohammed-023960313" target="_blank">
+            <a class="btn btn-outline"
+               href="https://uk.linkedin.com/in/esa-mohammed-023960313"
+               target="_blank"
+               rel="noopener noreferrer">
                 LinkedIn ↗
             </a>
         </div>
+
     </div>
 
-    <img
-        class="hero-photo"
-        src="hero.jpg.jpg"
-        alt="Esa Mohammed"
-    >
+    <div class="hero-visual">
+
+        <div class="hero-frame">
+            <img
+                class="hero-photo"
+                src="hero.jpg.jpg"
+                alt="Portrait of Esa Mohammed"
+            >
+        </div>
+
+        <div class="hero-caption">
+            Solihull · United Kingdom
+        </div>
+
+    </div>
+
 </section>
 
 
 <!-- STATS -->
 
-<div class="container stats">
+<div class="stats-wrap">
+    <div class="container stats">
 
-    <div class="stat">
-        <span class="stat-number">~4,000</span>
-        <span class="stat-label">
-            votes in the Youth Commissioner election
-        </span>
+        <div class="stat">
+            <span class="stat-number">~4,000</span>
+            <span class="stat-label">Votes in the Youth Commissioner election</span>
+        </div>
+
+        <div class="stat">
+            <span class="stat-number">100+</span>
+            <span class="stat-label">Equal Futures Hub members</span>
+        </div>
+
+        <div class="stat">
+            <span class="stat-number">12+</span>
+            <span class="stat-label">Countries represented</span>
+        </div>
+
+        <div class="stat">
+            <span class="stat-number">2026</span>
+            <span class="stat-label">TEDxYouth speaker</span>
+        </div>
+
     </div>
-
-    <div class="stat">
-        <span class="stat-number">100+</span>
-        <span class="stat-label">
-            Equal Futures Hub members
-        </span>
-    </div>
-
-    <div class="stat">
-        <span class="stat-number">12+</span>
-        <span class="stat-label">
-            countries represented
-        </span>
-    </div>
-
-    <div class="stat">
-        <span class="stat-number">2026</span>
-        <span class="stat-label">
-            TEDxYouth speaker
-        </span>
-    </div>
-
 </div>
 
 
 <!-- ABOUT -->
 
-<section id="about">
+<section class="content-section" id="about">
     <div class="container">
 
-        <div class="section-kicker">01 · About</div>
+        <div class="section-kicker">01 / About</div>
 
-        <div class="about">
+        <div class="about-grid">
 
-            <img
-                src="founder.jpg.jpg"
-                alt="Esa Mohammed"
-            >
+            <div class="about-image-wrap">
+                <img
+                    class="about-image"
+                    src="founder.jpg.jpg"
+                    alt="Esa Mohammed"
+                    loading="lazy"
+                >
+            </div>
 
-            <div class="about-text">
+            <div class="about-copy">
 
-                <div class="section-title">
+                <h2 class="section-title">
                     Building things.<br>
                     Representing people.
-                </div>
+                </h2>
 
                 <p>
                     I work at the intersection of youth voice, public service
@@ -682,6 +1098,11 @@ footer{
                     entrepreneurship and public speaking.
                 </p>
 
+                <div class="about-note">
+                    The aim is not simply to be part of the conversation,
+                    but to help shape what comes next.
+                </div>
+
             </div>
 
         </div>
@@ -691,14 +1112,14 @@ footer{
 
 <!-- PUBLIC SERVICE -->
 
-<section id="service" class="dark-section">
+<section class="content-section dark-section" id="service">
     <div class="container">
 
-        <div class="section-kicker">02 · Public Service</div>
+        <div class="section-kicker">02 / Public Service</div>
 
-        <div class="section-title">
-            Representing young people.
-        </div>
+        <h2 class="section-title">
+            Representing<br>young people.
+        </h2>
 
         <p class="section-intro">
             Elected Youth Commissioner for Solihull, working with young people,
@@ -707,60 +1128,52 @@ footer{
 
         <div class="service-grid">
 
-            <div class="service-card">
-                <div class="service-card-number">01</div>
-
+            <article class="service-card">
+                <div class="service-card-number">01 — REPRESENTATION</div>
                 <h3>Youth Commissioner</h3>
-
                 <p>
                     Elected by young people in Solihull to represent their views
                     and help shape conversations around policing, safety and
                     youth voice.
                 </p>
-            </div>
+            </article>
 
-            <div class="service-card">
-                <div class="service-card-number">02</div>
-
+            <article class="service-card">
+                <div class="service-card-number">02 — PARTICIPATION</div>
                 <h3>Youth Voice</h3>
-
                 <p>
                     Bringing young people's experiences and concerns directly
                     into conversations with decision-makers.
                 </p>
-            </div>
+            </article>
 
-            <div class="service-card">
-                <div class="service-card-number">03</div>
-
+            <article class="service-card">
+                <div class="service-card-number">03 — COMMUNITY</div>
                 <h3>Policing</h3>
-
                 <p>
                     Engaging with officers and senior policing figures on issues
                     affecting young people and communities.
                 </p>
-            </div>
+            </article>
 
-            <div class="service-card">
-                <div class="service-card-number">04</div>
-
+            <article class="service-card">
+                <div class="service-card-number">04 — ACCOUNTABILITY</div>
                 <h3>Accountability</h3>
-
                 <p>
                     Asking difficult questions and pushing for meaningful
                     engagement between institutions and the young people they serve.
                 </p>
-            </div>
+            </article>
 
         </div>
 
-        <div style="margin-top:35px;">
+        <div class="service-link">
             <a
-                class="btn"
+                class="btn btn-outline"
                 style="border-color:white;color:white;"
                 href="https://www.westmidlands-pcc.gov.uk/youth-commissioners-hit-the-frontline-to-tackle-crime-and-represent-young-voices/"
                 target="_blank"
-            >
+                rel="noopener noreferrer">
                 Read official PCC coverage ↗
             </a>
         </div>
@@ -771,32 +1184,33 @@ footer{
 
 <!-- FOUNDER -->
 
-<section id="founder">
+<section class="content-section" id="founder">
     <div class="container">
 
-        <div class="section-kicker">03 · Founder</div>
+        <div class="section-kicker">03 / Founder</div>
 
-        <div class="section-title">
-            Equal Futures Hub.
-        </div>
+        <h2 class="section-title">Equal Futures Hub.</h2>
 
         <div class="founder-grid">
 
-            <img
-                class="founder-image"
-                src="commissioner.jpg.jpg"
-                alt="Esa Mohammed"
-            >
+            <div class="founder-image-wrap">
+                <img
+                    class="founder-image"
+                    src="commissioner.jpg.jpg"
+                    alt="Esa Mohammed at a public service event"
+                    loading="lazy"
+                >
+            </div>
 
             <div class="founder-copy">
 
                 <div class="big-number">100+</div>
 
                 <div class="small-label">
-                    young people connected through the movement
+                    YOUNG PEOPLE CONNECTED THROUGH THE MOVEMENT
                 </div>
 
-                <p style="margin-top:35px;">
+                <p>
                     Equal Futures Hub is a youth-led international movement
                     focused on inequality of opportunity — including education
                     and economic inequality.
@@ -813,6 +1227,15 @@ footer{
                     people regardless of where they start.
                 </p>
 
+                <div class="buttons">
+                    <a class="btn btn-dark"
+                       href="https://equal-futures-hub.lovable.app/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Visit Equal Futures Hub ↗
+                    </a>
+                </div>
+
             </div>
 
         </div>
@@ -822,24 +1245,25 @@ footer{
 
 <!-- INTERNATIONAL -->
 
-<section id="international">
+<section class="content-section" id="international">
     <div class="container">
 
-        <div class="section-kicker">04 · International Affairs</div>
+        <div class="section-kicker">04 / International Affairs</div>
 
         <div class="international-grid">
 
             <div>
-                <div class="section-title">
-                    Diplomacy without borders.
-                </div>
+
+                <h2 class="section-title">
+                    Diplomacy<br>without borders.
+                </h2>
 
                 <p class="section-intro">
                     Developing experience through international Model United
                     Nations, diplomacy and youth policy.
                 </p>
 
-                <div class="list" style="margin-top:40px;">
+                <div class="list">
 
                     <div class="list-item">
                         <strong>Model United Nations</strong>
@@ -862,13 +1286,17 @@ footer{
                     </div>
 
                 </div>
+
             </div>
 
-            <img
-                class="international-image"
-                src="leader.jpg.jpeg"
-                alt="Esa Mohammed at an international event"
-            >
+            <div class="international-image-wrap">
+                <img
+                    class="international-image"
+                    src="leader.jpg.jpeg"
+                    alt="Esa Mohammed at an international event"
+                    loading="lazy"
+                >
+            </div>
 
         </div>
 
@@ -878,55 +1306,58 @@ footer{
 
 <!-- SPEAKING -->
 
-<section id="speaking" class="dark-section">
-
+<section class="content-section dark-section" id="speaking">
     <div class="container">
 
-        <div class="section-kicker">05 · Speaking</div>
+        <div class="section-kicker">05 / Speaking</div>
 
-        <div class="section-title">
-            Putting ideas on the stage.
-        </div>
+        <h2 class="section-title">
+            Putting ideas<br>on the stage.
+        </h2>
+
+        <p class="section-intro">
+            Exploring the relationship between young people, institutions
+            and the decisions that shape our future.
+        </p>
 
         <div class="speaking-grid">
 
-            <div class="speaking-card">
+            <article class="speaking-card">
+                <div class="speaking-number">01 / TEDx</div>
                 <h3>TEDxYouth Doncaster</h3>
-
                 <p>
                     Selected speaker for TEDxYouth Doncaster 2026, speaking
                     about youth representation and global governance.
                 </p>
-            </div>
+            </article>
 
-            <div class="speaking-card">
+            <article class="speaking-card">
+                <div class="speaking-number">02 / OXFORD</div>
                 <h3>Oxford</h3>
-
                 <p>
                     Invited to speak through youth and policy-related
                     opportunities connected with Oxford University.
                 </p>
-            </div>
+            </article>
 
-            <div class="speaking-card">
+            <article class="speaking-card">
+                <div class="speaking-number">03 / UNESCO</div>
                 <h3>UNESCO</h3>
-
                 <p>
                     Invited to UNESCO Headquarters in Paris through youth
                     leadership and international engagement.
                 </p>
-            </div>
+            </article>
 
         </div>
 
     </div>
-
 </section>
 
 
 <!-- QUOTE -->
 
-<section>
+<section class="content-section quote-section">
     <div class="container">
 
         <div class="quote">
@@ -948,60 +1379,50 @@ footer{
 
 <!-- TIMELINE -->
 
-<section>
+<section class="content-section" id="timeline">
     <div class="container">
 
-        <div class="section-kicker">06 · Timeline</div>
+        <div class="section-kicker">06 / Timeline</div>
 
-        <div class="section-title">
-            The journey so far.
-        </div>
+        <h2 class="section-title">The journey so far.</h2>
 
         <div class="timeline">
 
-            <div class="timeline-item">
+            <article class="timeline-item">
                 <div class="timeline-year">2025</div>
-
                 <h3>Elected Youth Commissioner</h3>
-
                 <p>
                     Elected Youth Commissioner for Solihull after an election
                     involving thousands of young voters.
                 </p>
-            </div>
+            </article>
 
-            <div class="timeline-item">
+            <article class="timeline-item">
                 <div class="timeline-year">2026</div>
-
                 <h3>Equal Futures Hub</h3>
-
                 <p>
                     Built an international youth movement focused on equality
                     of opportunity.
                 </p>
-            </div>
+            </article>
 
-            <div class="timeline-item">
+            <article class="timeline-item">
                 <div class="timeline-year">2026</div>
-
                 <h3>International Diplomacy</h3>
-
                 <p>
                     Continued developing experience through international MUN,
                     diplomacy and youth policy.
                 </p>
-            </div>
+            </article>
 
-            <div class="timeline-item">
+            <article class="timeline-item">
                 <div class="timeline-year">2026</div>
-
                 <h3>TEDxYouth</h3>
-
                 <p>
                     Selected to speak at TEDxYouth Doncaster on the future of
                     youth representation in global governance.
                 </p>
-            </div>
+            </article>
 
         </div>
 
@@ -1011,58 +1432,49 @@ footer{
 
 <!-- MEDIA -->
 
-<section id="media">
+<section class="content-section" id="media">
     <div class="container">
 
-        <div class="section-kicker">07 · Media & Evidence</div>
+        <div class="section-kicker">07 / Media & Evidence</div>
 
-        <div class="section-title">
-            Public record.
-        </div>
+        <h2 class="section-title">Public record.</h2>
+
+        <p class="section-intro">
+            Selected coverage and public references documenting work in
+            youth representation and public service.
+        </p>
 
         <div class="media-list">
 
-            <a
-                class="media-item"
-                href="https://solihullobserver.co.uk/news/youth-commissioners-begin-their-two-year-term-in-office/"
-                target="_blank"
-            >
-                <strong>
-                    Solihull Observer — Youth Commissioners begin their two-year term
-                </strong>
+            <a class="media-item"
+               href="https://solihullobserver.co.uk/news/youth-commissioners-begin-their-two-year-term-in-office/"
+               target="_blank"
+               rel="noopener noreferrer">
+                <strong>Solihull Observer — Youth Commissioners begin their two-year term</strong>
                 <span>↗</span>
             </a>
 
-            <a
-                class="media-item"
-                href="https://solihullobserver.co.uk/news/youth-commissioners-head-to-the-frontline-of-policing/"
-                target="_blank"
-            >
-                <strong>
-                    Solihull Observer — Youth Commissioners head to the frontline
-                </strong>
+            <a class="media-item"
+               href="https://solihullobserver.co.uk/news/youth-commissioners-head-to-the-frontline-of-policing/"
+               target="_blank"
+               rel="noopener noreferrer">
+                <strong>Solihull Observer — Youth Commissioners head to the frontline</strong>
                 <span>↗</span>
             </a>
 
-            <a
-                class="media-item"
-                href="https://www.westmidlands-pcc.gov.uk/empowering-the-next-generation-pcc-welcomes-new-youth-commissioners-after-record-votes/"
-                target="_blank"
-            >
-                <strong>
-                    West Midlands PCC — New Youth Commissioners
-                </strong>
+            <a class="media-item"
+               href="https://www.westmidlands-pcc.gov.uk/empowering-the-next-generation-pcc-welcomes-new-youth-commissioners-after-record-votes/"
+               target="_blank"
+               rel="noopener noreferrer">
+                <strong>West Midlands PCC — New Youth Commissioners</strong>
                 <span>↗</span>
             </a>
 
-            <a
-                class="media-item"
-                href="https://www.westmidlands-pcc.gov.uk/youth-commissioners-hit-the-frontline-to-tackle-crime-and-represent-young-voices/"
-                target="_blank"
-            >
-                <strong>
-                    West Midlands PCC — Youth Commissioners on the frontline
-                </strong>
+            <a class="media-item"
+               href="https://www.westmidlands-pcc.gov.uk/youth-commissioners-hit-the-frontline-to-tackle-crime-and-represent-young-voices/"
+               target="_blank"
+               rel="noopener noreferrer">
+                <strong>West Midlands PCC — Youth Commissioners on the frontline</strong>
                 <span>↗</span>
             </a>
 
@@ -1071,19 +1483,49 @@ footer{
     </div>
 </section>
 
+
+<!-- CONTACT -->
+
+<section class="content-section contact-section" id="contact">
+    <div class="container contact-inner">
+
+        <div>
+            <div class="section-kicker">Get in touch</div>
+
+            <h2 class="section-title">
+                Let's start<br>a conversation.
+            </h2>
+
+            <p>
+                For speaking, public service and professional enquiries.
+            </p>
+        </div>
+
+        <a class="btn btn-dark" href="https://uk.linkedin.com/in/esa-mohammed-023960313"
+           target="_blank" rel="noopener noreferrer">
+            Connect on LinkedIn ↗
+        </a>
+
+    </div>
+</section>
+
 </main>
 
+
+<!-- FOOTER -->
 
 <footer>
     <div class="container footer-inner">
 
-        <span>
-            © 2026 Esa Mohammed
-        </span>
+        <div class="footer-brand">
+            ESA MOHAMMED
+        </div>
 
-        <span>
-            Youth voice · Public service · International affairs
-        </span>
+        <div class="footer-note">
+            © 2026 Esa Mohammed · Youth Voice · Public Service · Global Perspective
+        </div>
+
+        <a href="#top" class="back-top">BACK TO TOP ↑</a>
 
     </div>
 </footer>
